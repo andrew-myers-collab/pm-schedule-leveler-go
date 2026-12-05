@@ -1,0 +1,27 @@
+{
+  "findings": [],
+  "tasks": [
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "basis": "calendar",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-01",
+      "status": "due",
+      "task_id": "PM-001",
+      "window_end": "2026-12-04",
+      "window_start": "2026-11-28"
+    },
+    {
+      "asset_id": "DEMO-COMP-02",
+      "basis": "meter",
+      "craft": "MECH",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-08",
+      "status": "upcoming",
+      "task_id": "PM-002",
+      "window_end": "2026-12-11",
+      "window_start": "2026-12-05"
+    }
+  ]
+}

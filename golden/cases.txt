@@ -1,0 +1,32 @@
+plant due-json 0 due --today 2026-12-01 --format json
+plant due-text 0 due --today 2026-12-01
+plant due-csv 0 due --today 2026-12-01 --format csv
+plant overdue-json 1 overdue --today 2026-12-01 --format json
+plant overdue-text 1 overdue --today 2026-12-01
+plant upcoming-json 0 upcoming --today 2026-12-01 --days 14 --format json
+plant upcoming-default-json 0 upcoming --today 2026-12-01 --format json
+plant upcoming-text 0 upcoming --today 2026-12-01 --days 14
+plant check-json 0 check --today 2026-12-01 --format json
+plant check-text 0 check --today 2026-12-01
+plant level-json 1 level --today 2026-12-01 --weeks 12 --format json
+plant level-text 1 level --today 2026-12-01 --weeks 12
+plant level-csv 1 level --today 2026-12-01 --weeks 12 --format csv --out OUT
+clean due-json 0 due --today 2026-12-01 --format json
+clean overdue-text 0 overdue --today 2026-12-01
+clean upcoming-json 0 upcoming --today 2026-12-01 --format json
+clean check-json 0 check --today 2026-12-01 --format json
+clean check-text 0 check --today 2026-12-01
+clean level-json 0 level --today 2026-12-01 --format json
+clean level-text 0 level --today 2026-12-01
+clean level-csv 0 level --today 2026-12-01 --format csv --out OUT
+edge due-json 0 due --today 2026-12-28 --format json
+edge due-text 0 due --today 2026-12-28
+edge overdue-json 1 overdue --today 2026-12-28 --format json
+edge upcoming-json 0 upcoming --today 2026-12-28 --days 21 --format json
+edge check-json 0 check --today 2026-12-28 --format json
+edge check-csv 0 check --today 2026-12-28 --format csv
+edge level-json 1 level --today 2026-12-28 --weeks 6 --format json
+edge level-text 1 level --today 2026-12-28 --weeks 6
+edge level-csv 1 level --today 2026-12-28 --weeks 6 --format csv --out OUT
+badinput due-text 2 due --today 2026-12-01
+badinput level-json 2 level --today 2026-12-01 --format json

@@ -1,0 +1,32 @@
+task_id  asset_id       occurrence  nominal_due  window_start  window_end  est_hours  craft
+PM-039   DEMO-LIFT-09   2           2026-12-03   2026-12-02    2026-12-04  1.00       ELEC
+PM-013   DEMO-PUMP-01   1           2026-12-04   2026-12-03    2026-12-05  0.50       ELEC
+PM-017   DEMO-MIXER-05  1           2026-12-04   2026-12-03    2026-12-05  2.00       LUBE
+PM-040   DEMO-MOTOR-04  1           2026-12-04   2026-12-03    2026-12-05  0.50       LUBE
+PM-027   DEMO-MOTOR-04  1           2026-12-05   2026-12-03    2026-12-07  0.50       ELEC
+PM-018   DEMO-LIFT-09   1           2026-12-06   2026-12-05    2026-12-07  0.50       LUBE
+PM-032   DEMO-MIXER-05  1           2026-12-06   2026-12-05    2026-12-07  1.50       MECH
+PM-011   DEMO-COMP-02   1           2026-12-07   2026-12-06    2026-12-08  1.50       ELEC
+PM-015   DEMO-MOTOR-04  1           2026-12-07   2026-12-05    2026-12-09  1.50       ELEC
+PM-029   DEMO-OVEN-08   1           2026-12-07   2026-12-06    2026-12-08  1.50       LUBE
+PM-002   DEMO-MIXER-05  1           2026-12-08   2026-12-07    2026-12-09  1.00       ELEC
+PM-006   DEMO-PUMP-01   1           2026-12-09   2026-12-06    2026-12-12  0.50       LUBE
+PM-026   DEMO-PRESS-07  2           2026-12-11   2026-12-08    2026-12-14  1.50       MECH
+PM-024   DEMO-LIFT-09   1           2026-12-12   2026-12-10    2026-12-14  3.00       LUBE
+PM-018   DEMO-LIFT-09   2           2026-12-13   2026-12-12    2026-12-14  0.50       LUBE
+PM-032   DEMO-MIXER-05  2           2026-12-13   2026-12-12    2026-12-14  1.50       MECH
+PM-034   DEMO-MOTOR-04  1           2026-12-13   2026-12-12    2026-12-14  2.00       LUBE
+PM-035   DEMO-LIFT-09   1           2026-12-13   2026-12-12    2026-12-14  3.00       MECH
+PM-011   DEMO-COMP-02   2           2026-12-14   2026-12-13    2026-12-15  1.50       ELEC
+PM-029   DEMO-OVEN-08   2           2026-12-14   2026-12-13    2026-12-15  1.50       LUBE
+PM-002   DEMO-MIXER-05  2           2026-12-15   2026-12-14    2026-12-16  1.00       ELEC
+PM-009   DEMO-FAN-03    1           2026-12-15   2026-12-06    2026-12-24  6.00       ELEC
+PM-025   DEMO-FAN-03    1           2026-12-15   2026-12-13    2026-12-17  4.00       MECH
+PM-037   DEMO-MIXER-05  1           2026-12-15   2026-12-10    2026-12-20  4.00       ELEC
+
+Findings (5)
+PM005 warning: DEMO-COMP-02: reading 24.8 on 2026-09-23 is lower than 2443.7 on 2026-09-22
+PM010 warning: PM-021: overdue, nominal due 2026-11-19, 12 days late
+PM010 warning: PM-026: overdue, nominal due 2026-11-11, 20 days late
+PM010 warning: PM-039: overdue, nominal due 2026-11-19, 12 days late
+PM030 warning: PM-020: no run rate for DEMO-FILL-11, meter basis skipped; task left out

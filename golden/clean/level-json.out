@@ -1,0 +1,179 @@
+{
+  "findings": [],
+  "load": [
+    {
+      "after": 1.5,
+      "before": 1.5,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2026-W49"
+    },
+    {
+      "after": 2.0,
+      "before": 2.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2026-W50"
+    },
+    {
+      "after": 0.0,
+      "before": 0.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2026-W51"
+    },
+    {
+      "after": 0.0,
+      "before": 0.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2026-W52"
+    },
+    {
+      "after": 1.5,
+      "before": 1.5,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2026-W53"
+    },
+    {
+      "after": 2.0,
+      "before": 2.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W01"
+    },
+    {
+      "after": 0.0,
+      "before": 0.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W02"
+    },
+    {
+      "after": 0.0,
+      "before": 0.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W03"
+    },
+    {
+      "after": 1.5,
+      "before": 1.5,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W04"
+    },
+    {
+      "after": 0.0,
+      "before": 0.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W05"
+    },
+    {
+      "after": 2.0,
+      "before": 2.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W06"
+    },
+    {
+      "after": 0.0,
+      "before": 0.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W07"
+    }
+  ],
+  "peaks": {
+    "MECH": {
+      "peak_after": 2.0,
+      "peak_before": 2.0,
+      "ratio_after": 2.29,
+      "ratio_before": 2.29
+    }
+  },
+  "schedule": [
+    {
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "flag": "",
+      "nominal_due": "2026-12-01",
+      "occurrence": 1,
+      "shift_days": -1,
+      "task_id": "PM-001",
+      "week_nominal": "2026-W49",
+      "week_scheduled": "2026-W49",
+      "window_end": "2026-12-04",
+      "window_start": "2026-11-28"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 2.0,
+      "flag": "",
+      "nominal_due": "2026-12-08",
+      "occurrence": 1,
+      "shift_days": -1,
+      "task_id": "PM-002",
+      "week_nominal": "2026-W50",
+      "week_scheduled": "2026-W50",
+      "window_end": "2026-12-11",
+      "window_start": "2026-12-05"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "flag": "",
+      "nominal_due": "2026-12-31",
+      "occurrence": 2,
+      "shift_days": -3,
+      "task_id": "PM-001",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-03",
+      "window_start": "2026-12-28"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 2.0,
+      "flag": "",
+      "nominal_due": "2027-01-09",
+      "occurrence": 2,
+      "shift_days": -3,
+      "task_id": "PM-002",
+      "week_nominal": "2027-W01",
+      "week_scheduled": "2027-W01",
+      "window_end": "2027-01-12",
+      "window_start": "2027-01-06"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "flag": "",
+      "nominal_due": "2027-01-30",
+      "occurrence": 3,
+      "shift_days": -3,
+      "task_id": "PM-001",
+      "week_nominal": "2027-W04",
+      "week_scheduled": "2027-W04",
+      "window_end": "2027-02-02",
+      "window_start": "2027-01-27"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 2.0,
+      "flag": "",
+      "nominal_due": "2027-02-10",
+      "occurrence": 3,
+      "shift_days": -2,
+      "task_id": "PM-002",
+      "week_nominal": "2027-W06",
+      "week_scheduled": "2027-W06",
+      "window_end": "2027-02-13",
+      "window_start": "2027-02-07"
+    }
+  ],
+  "today": "2026-12-01",
+  "weeks": 12
+}

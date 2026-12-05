@@ -1,0 +1,11 @@
+# Build output
+/pm-schedule-leveler-go
+/pm-schedule-leveler-go.exe
+*.exe
+*.wasm
+*.test
+coverage.out
+demo-output.txt
+schedule.csv
+.idea/
+.vscode/

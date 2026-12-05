@@ -1,0 +1,13 @@
+asset_id,name,default_rate_h_per_day
+DEMO-PUMP-01,Demo pump 01,
+DEMO-COMP-02,Demo comp 02,
+DEMO-FAN-03,Demo fan 03,8.5
+DEMO-MOTOR-04,Demo motor 04,
+DEMO-MIXER-05,Demo mixer 05,
+DEMO-CHILL-06,Demo chill 06,7.2
+DEMO-PRESS-07,Demo press 07,
+DEMO-OVEN-08,Demo oven 08,
+DEMO-LIFT-09,Demo lift 09,17.7
+DEMO-PACK-10,Demo pack 10,
+DEMO-FILL-11,Demo fill 11,
+DEMO-CONV-12,Demo conv 12,10.9

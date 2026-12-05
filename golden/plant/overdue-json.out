@@ -1,0 +1,67 @@
+{
+  "findings": [
+    {
+      "code": "PM005",
+      "message": "DEMO-COMP-02: reading 24.8 on 2026-09-23 is lower than 2443.7 on 2026-09-22",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "PM-021: overdue, nominal due 2026-11-19, 12 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "PM-026: overdue, nominal due 2026-11-11, 20 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "PM-039: overdue, nominal due 2026-11-19, 12 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM030",
+      "message": "PM-020: no run rate for DEMO-FILL-11, meter basis skipped; task left out",
+      "severity": "warning"
+    }
+  ],
+  "tasks": [
+    {
+      "asset_id": "DEMO-PRESS-07",
+      "basis": "calendar",
+      "craft": "MECH",
+      "days_late": 20,
+      "est_hours": 1.5,
+      "nominal_due": "2026-11-11",
+      "status": "overdue",
+      "task_id": "PM-026",
+      "window_end": "2026-11-14",
+      "window_start": "2026-11-08"
+    },
+    {
+      "asset_id": "DEMO-PACK-10",
+      "basis": "calendar",
+      "craft": "LUBE",
+      "days_late": 12,
+      "est_hours": 2.0,
+      "nominal_due": "2026-11-19",
+      "status": "overdue",
+      "task_id": "PM-021",
+      "window_end": "2026-11-22",
+      "window_start": "2026-11-16"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "basis": "calendar",
+      "craft": "ELEC",
+      "days_late": 12,
+      "est_hours": 1.0,
+      "nominal_due": "2026-11-19",
+      "status": "overdue",
+      "task_id": "PM-039",
+      "window_end": "2026-11-20",
+      "window_start": "2026-11-18"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+task_id,asset_id,description,craft,est_hours,interval_days,interval_hours,tol_pct,last_done_date,last_done_meter
+E-08,DEMO-A2,"Clean, inspect",ELEC,0.5,3,,50,2026-12-27,
+E-01,DEMO-A1,Weekly wipe,MECH,1,7,,10,2026-10-01,
+E-02,DEMO-A1,Both basis,MECH,3,60,400,10,2026-12-01,100
+E-03,DEMO-A2,Meter task,ELEC,4.25,,200,15,2026-12-01,0
+E-04,DEMO-A3,No rate meter only,ELEC,2,,100,10,2026-12-01,0
+E-05,DEMO-A3,No rate both,ELEC,2,14,100,,2026-12-20,0
+E-06,DEMO-A1,Big job,MECH,30,21,,5,2026-12-10,
+E-07,DEMO-A1,Big job 2,MECH,25,21,,5,2026-12-10,

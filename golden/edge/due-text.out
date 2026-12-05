@@ -1,0 +1,14 @@
+task_id  asset_id  basis       nominal_due  window_start  window_end  status    est_hours  craft
+E-01     DEMO-A1   calendar    2026-10-08   2026-10-07    2026-10-09  overdue   1.00       MECH
+E-02     DEMO-A1   both:meter  2027-01-20   2027-01-15    2027-01-25  upcoming  3.00       MECH
+E-03     DEMO-A2   meter       2027-01-11   2027-01-08    2027-01-14  upcoming  4.25       ELEC
+E-05     DEMO-A3   calendar    2027-01-03   2027-01-02    2027-01-04  upcoming  2.00       ELEC
+E-06     DEMO-A1   calendar    2026-12-31   2026-12-30    2027-01-01  upcoming  30.00      MECH
+E-07     DEMO-A1   calendar    2026-12-31   2026-12-30    2027-01-01  upcoming  25.00      MECH
+E-08     DEMO-A2   calendar    2026-12-30   2026-12-28    2027-01-01  due       0.50       ELEC
+
+Findings (4)
+PM005 warning: DEMO-A2: reading 10 on 2026-12-23 is lower than 520 on 2026-12-22
+PM010 warning: E-01: overdue, nominal due 2026-10-08, 81 days late
+PM030 warning: E-04: no run rate for DEMO-A3, meter basis skipped; task left out
+PM030 warning: E-05: no run rate for DEMO-A3, meter basis skipped

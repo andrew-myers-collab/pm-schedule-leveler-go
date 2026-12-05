@@ -1,0 +1,11 @@
+task_id  asset_id       basis     nominal_due  window_start  window_end  status   est_hours  craft  days_late
+PM-026   DEMO-PRESS-07  calendar  2026-11-11   2026-11-08    2026-11-14  overdue  1.50       MECH   20
+PM-021   DEMO-PACK-10   calendar  2026-11-19   2026-11-16    2026-11-22  overdue  2.00       LUBE   12
+PM-039   DEMO-LIFT-09   calendar  2026-11-19   2026-11-18    2026-11-20  overdue  1.00       ELEC   12
+
+Findings (5)
+PM005 warning: DEMO-COMP-02: reading 24.8 on 2026-09-23 is lower than 2443.7 on 2026-09-22
+PM010 warning: PM-021: overdue, nominal due 2026-11-19, 12 days late
+PM010 warning: PM-026: overdue, nominal due 2026-11-11, 20 days late
+PM010 warning: PM-039: overdue, nominal due 2026-11-19, 12 days late
+PM030 warning: PM-020: no run rate for DEMO-FILL-11, meter basis skipped; task left out

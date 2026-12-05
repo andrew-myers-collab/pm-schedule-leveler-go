@@ -1,0 +1,23 @@
+PM005 warning: DEMO-A2: reading 10 on 2026-12-23 is lower than 520 on 2026-12-22
+PM010 warning: E-01: overdue, nominal due 2026-10-08, 81 days late
+PM020 warning: ELEC week 2027-W01: load 0.50 h is over capacity 0.00 h
+PM020 warning: ELEC week 2027-W03: load 1.00 h is over capacity 0.00 h
+PM020 warning: ELEC week 2027-W04: load 5.25 h is over capacity 0.00 h
+PM020 warning: ELEC week 2027-W05: load 3.50 h is over capacity 0.00 h
+PM020 warning: MECH week 2026-W53: load 68.00 h is over capacity 40.00 h
+PM020 warning: MECH week 2027-W03: load 56.00 h is over capacity 40.00 h
+PM020 warning: MECH week 2027-W04: load 1.00 h is over capacity 0.00 h
+PM020 warning: MECH week 2027-W05: load 1.00 h is over capacity 0.00 h
+PM021 warning: E-01 occurrence 10: window 2026-12-09..2026-12-11 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 11: window 2026-12-16..2026-12-18 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 12: window 2026-12-23..2026-12-25 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 2: window 2026-10-14..2026-10-16 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 3: window 2026-10-21..2026-10-23 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 4: window 2026-10-28..2026-10-30 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 5: window 2026-11-04..2026-11-06 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 6: window 2026-11-11..2026-11-13 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 7: window 2026-11-18..2026-11-20 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 8: window 2026-11-25..2026-11-27 is outside the horizon, placed in 2026-W53
+PM021 warning: E-01 occurrence 9: window 2026-12-02..2026-12-04 is outside the horizon, placed in 2026-W53
+PM030 warning: E-04: no run rate for DEMO-A3, meter basis skipped; task left out
+PM030 warning: E-05: no run rate for DEMO-A3, meter basis skipped

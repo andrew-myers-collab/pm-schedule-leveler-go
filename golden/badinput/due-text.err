@@ -1,0 +1,19 @@
+PM001 error: assets.csv line 2: bad number 'abc'
+PM002 error: assets.csv line 3: duplicate asset_id DEMO-B1
+PM001 error: assets.csv line 4: asset_id is empty
+PM001 error: assets.csv line 5: bad number '-1'
+PM001 error: meters.csv line 2: bad date '2026-02-30'
+PM001 error: meters.csv line 3: bad number 'x'
+PM001 error: tasks.csv line 2 est_hours: bad number '0'
+PM001 error: tasks.csv line 3 interval_days: days must be a whole number
+PM003 error: tasks.csv line 4: B-03 has no interval
+PM003 error: tasks.csv line 5: B-04 has an interval <= 0
+PM003 error: tasks.csv line 6: B-05 has interval_hours but no last_done_meter
+PM001 error: tasks.csv line 8 last_done_date: bad date '11/01/2026'
+PM001 error: tasks.csv line 11: task_id is empty
+PM001 error: tasks.csv line 11 tol_pct: bad number 'nan'
+PM004 error: capacity.csv line 2: week_start 2026-12-01 is not a Monday
+PM001 error: capacity.csv line 3: bad number 'inf'
+PM002 error: task B-06: unknown asset_id DEMO-B9
+PM002 error: duplicate task_id B-07
+PM002 error: meters.csv: unknown asset_id DEMO-ZZ

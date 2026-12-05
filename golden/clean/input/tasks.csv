@@ -1,0 +1,3 @@
+task_id,asset_id,description,craft,est_hours,interval_days,interval_hours,tol_pct,last_done_date,last_done_meter
+PM-001,DEMO-PUMP-01,Lubricate bearings,MECH,1.5,30,,10,2026-11-01,
+PM-002,DEMO-COMP-02,Change oil filter,MECH,2.0,,500,10,2026-10-20,1200

@@ -1,0 +1,35 @@
+{
+  "findings": [],
+  "occurrences": [
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-01",
+      "occurrence": 1,
+      "task_id": "PM-001",
+      "window_end": "2026-12-04",
+      "window_start": "2026-11-28"
+    },
+    {
+      "asset_id": "DEMO-COMP-02",
+      "craft": "MECH",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-08",
+      "occurrence": 1,
+      "task_id": "PM-002",
+      "window_end": "2026-12-11",
+      "window_start": "2026-12-05"
+    },
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-31",
+      "occurrence": 2,
+      "task_id": "PM-001",
+      "window_end": "2027-01-03",
+      "window_start": "2026-12-28"
+    }
+  ]
+}

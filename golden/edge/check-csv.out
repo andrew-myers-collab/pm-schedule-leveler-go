@@ -1,0 +1,5 @@
+code,severity,message
+PM005,warning,DEMO-A2: reading 10 on 2026-12-23 is lower than 520 on 2026-12-22
+PM010,warning,"E-01: overdue, nominal due 2026-10-08, 81 days late"
+PM030,warning,"E-04: no run rate for DEMO-A3, meter basis skipped; task left out"
+PM030,warning,"E-05: no run rate for DEMO-A3, meter basis skipped"

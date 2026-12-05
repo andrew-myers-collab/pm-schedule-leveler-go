@@ -1,0 +1,41 @@
+task_id,asset_id,description,craft,est_hours,interval_days,interval_hours,tol_pct,last_done_date,last_done_meter
+PM-001,DEMO-CHILL-06,Thermograph panel,ELEC,20.0,90,,1,2026-09-17,
+PM-002,DEMO-MIXER-05,Routine check,ELEC,1.0,7,,10,2026-12-01,
+PM-003,DEMO-PUMP-01,Oil change,LUBE,12.0,90,,15,2026-09-18,
+PM-004,DEMO-CONV-12,"Service, whichever first",MECH,3.0,90,1000,15,2026-10-07,2137
+PM-005,DEMO-MIXER-05,Inspect drive train,MECH,9.0,30,,20,2026-11-20,
+PM-006,DEMO-PUMP-01,Routine check,LUBE,0.5,30,,10,2026-11-09,
+PM-007,DEMO-PUMP-01,Meter-based service,LUBE,2.0,,250,15,2026-11-18,3373
+PM-008,DEMO-LIFT-09,Routine check,LUBE,2.0,90,,5,2026-10-22,
+PM-009,DEMO-FAN-03,Replace contactors,ELEC,6.0,90,,10,2026-09-16,
+PM-010,DEMO-FAN-03,Inspect drive train,MECH,9.0,30,,20,2026-11-20,
+PM-011,DEMO-COMP-02,"Service, whichever first",ELEC,1.5,7,250,5,2026-11-30,1236
+PM-012,DEMO-PUMP-01,Inspect drive train,MECH,9.0,30,,20,2026-11-20,
+PM-013,DEMO-PUMP-01,Routine check,ELEC,0.5,14,,5,2026-11-20,
+PM-014,DEMO-CHILL-06,Meter-based service,MECH,0.5,,500,15,2026-11-29,3350
+PM-015,DEMO-MOTOR-04,Meter-based service,ELEC,1.5,,250,15,2026-11-29,3672
+PM-016,DEMO-COMP-02,Meter-based service,LUBE,0.5,,1000,15,2026-12-01,1199
+PM-017,DEMO-MIXER-05,"Service, whichever first",LUBE,2.0,14,1000,5,2026-11-20,2470
+PM-018,DEMO-LIFT-09,"Service, whichever first",LUBE,0.5,7,500,10,2026-11-29,2633
+PM-019,DEMO-CONV-12,Oil change,LUBE,12.0,90,,15,2026-09-18,
+PM-020,DEMO-FILL-11,Replace filter,MECH,1.0,,500,10,2026-11-01,100
+PM-021,DEMO-PACK-10,Grease chain,LUBE,2.0,30,,10,2026-10-20,
+PM-022,DEMO-MOTOR-04,Thermograph panel,ELEC,20.0,90,,1,2026-09-17,
+PM-023,DEMO-CHILL-06,Routine check,MECH,2.0,90,,10,2026-10-14,
+PM-024,DEMO-LIFT-09,"Service, whichever first",LUBE,3.0,14,1000,15,2026-11-28,2508
+PM-025,DEMO-FAN-03,Routine check,MECH,4.0,14,,15,2026-12-01,
+PM-026,DEMO-PRESS-07,Check guards,MECH,1.5,30,,10,2026-10-12,
+PM-027,DEMO-MOTOR-04,"Service, whichever first",ELEC,0.5,7,250,15,2026-11-29,3645
+PM-028,DEMO-LIFT-09,Meter-based service,ELEC,0.5,,500,5,2026-11-30,2559
+PM-029,DEMO-OVEN-08,"Service, whichever first",LUBE,1.5,7,1000,15,2026-11-30,2019
+PM-030,DEMO-LIFT-09,Meter-based service,MECH,4.0,,500,15,2026-11-14,2585
+PM-031,DEMO-CONV-12,Thermograph panel,ELEC,20.0,90,,1,2026-09-17,
+PM-032,DEMO-MIXER-05,Routine check,MECH,1.5,7,,5,2026-11-29,
+PM-033,DEMO-CONV-12,Routine check,LUBE,4.0,90,,15,2026-11-16,
+PM-034,DEMO-MOTOR-04,Routine check,LUBE,2.0,14,,10,2026-11-29,
+PM-035,DEMO-LIFT-09,"Service, whichever first",MECH,3.0,90,250,10,2026-10-28,2690
+PM-036,DEMO-OVEN-08,Inspect drive train,MECH,9.0,30,,20,2026-11-20,
+PM-037,DEMO-MIXER-05,"Service, whichever first",ELEC,4.0,30,500,15,2026-11-15,2808
+PM-038,DEMO-CHILL-06,Routine check,ELEC,2.0,90,,5,2026-09-28,
+PM-039,DEMO-LIFT-09,Test limit switches,ELEC,1.0,14,,10,2026-11-05,
+PM-040,DEMO-MOTOR-04,"Service, whichever first",LUBE,0.5,7,250,10,2026-11-30,3623

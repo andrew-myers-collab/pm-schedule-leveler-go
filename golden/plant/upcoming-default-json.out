@@ -1,0 +1,641 @@
+{
+  "findings": [
+    {
+      "code": "PM005",
+      "message": "DEMO-COMP-02: reading 24.8 on 2026-09-23 is lower than 2443.7 on 2026-09-22",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "PM-021: overdue, nominal due 2026-11-19, 12 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "PM-026: overdue, nominal due 2026-11-11, 20 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "PM-039: overdue, nominal due 2026-11-19, 12 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM030",
+      "message": "PM-020: no run rate for DEMO-FILL-11, meter basis skipped; task left out",
+      "severity": "warning"
+    }
+  ],
+  "occurrences": [
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "ELEC",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-03",
+      "occurrence": 2,
+      "task_id": "PM-039",
+      "window_end": "2026-12-04",
+      "window_start": "2026-12-02"
+    },
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-04",
+      "occurrence": 1,
+      "task_id": "PM-013",
+      "window_end": "2026-12-05",
+      "window_start": "2026-12-03"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "LUBE",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-04",
+      "occurrence": 1,
+      "task_id": "PM-017",
+      "window_end": "2026-12-05",
+      "window_start": "2026-12-03"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-04",
+      "occurrence": 1,
+      "task_id": "PM-040",
+      "window_end": "2026-12-05",
+      "window_start": "2026-12-03"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-05",
+      "occurrence": 1,
+      "task_id": "PM-027",
+      "window_end": "2026-12-07",
+      "window_start": "2026-12-03"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-06",
+      "occurrence": 1,
+      "task_id": "PM-018",
+      "window_end": "2026-12-07",
+      "window_start": "2026-12-05"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-06",
+      "occurrence": 1,
+      "task_id": "PM-032",
+      "window_end": "2026-12-07",
+      "window_start": "2026-12-05"
+    },
+    {
+      "asset_id": "DEMO-COMP-02",
+      "craft": "ELEC",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-07",
+      "occurrence": 1,
+      "task_id": "PM-011",
+      "window_end": "2026-12-08",
+      "window_start": "2026-12-06"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "ELEC",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-07",
+      "occurrence": 1,
+      "task_id": "PM-015",
+      "window_end": "2026-12-09",
+      "window_start": "2026-12-05"
+    },
+    {
+      "asset_id": "DEMO-OVEN-08",
+      "craft": "LUBE",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-07",
+      "occurrence": 1,
+      "task_id": "PM-029",
+      "window_end": "2026-12-08",
+      "window_start": "2026-12-06"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "ELEC",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-08",
+      "occurrence": 1,
+      "task_id": "PM-002",
+      "window_end": "2026-12-09",
+      "window_start": "2026-12-07"
+    },
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-09",
+      "occurrence": 1,
+      "task_id": "PM-006",
+      "window_end": "2026-12-12",
+      "window_start": "2026-12-06"
+    },
+    {
+      "asset_id": "DEMO-PRESS-07",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-11",
+      "occurrence": 2,
+      "task_id": "PM-026",
+      "window_end": "2026-12-14",
+      "window_start": "2026-12-08"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "LUBE",
+      "est_hours": 3.0,
+      "nominal_due": "2026-12-12",
+      "occurrence": 1,
+      "task_id": "PM-024",
+      "window_end": "2026-12-14",
+      "window_start": "2026-12-10"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-13",
+      "occurrence": 2,
+      "task_id": "PM-018",
+      "window_end": "2026-12-14",
+      "window_start": "2026-12-12"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-13",
+      "occurrence": 2,
+      "task_id": "PM-032",
+      "window_end": "2026-12-14",
+      "window_start": "2026-12-12"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "LUBE",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-13",
+      "occurrence": 1,
+      "task_id": "PM-034",
+      "window_end": "2026-12-14",
+      "window_start": "2026-12-12"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "MECH",
+      "est_hours": 3.0,
+      "nominal_due": "2026-12-13",
+      "occurrence": 1,
+      "task_id": "PM-035",
+      "window_end": "2026-12-14",
+      "window_start": "2026-12-12"
+    },
+    {
+      "asset_id": "DEMO-COMP-02",
+      "craft": "ELEC",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-14",
+      "occurrence": 2,
+      "task_id": "PM-011",
+      "window_end": "2026-12-15",
+      "window_start": "2026-12-13"
+    },
+    {
+      "asset_id": "DEMO-OVEN-08",
+      "craft": "LUBE",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-14",
+      "occurrence": 2,
+      "task_id": "PM-029",
+      "window_end": "2026-12-15",
+      "window_start": "2026-12-13"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "ELEC",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-15",
+      "occurrence": 2,
+      "task_id": "PM-002",
+      "window_end": "2026-12-16",
+      "window_start": "2026-12-14"
+    },
+    {
+      "asset_id": "DEMO-FAN-03",
+      "craft": "ELEC",
+      "est_hours": 6.0,
+      "nominal_due": "2026-12-15",
+      "occurrence": 1,
+      "task_id": "PM-009",
+      "window_end": "2026-12-24",
+      "window_start": "2026-12-06"
+    },
+    {
+      "asset_id": "DEMO-FAN-03",
+      "craft": "MECH",
+      "est_hours": 4.0,
+      "nominal_due": "2026-12-15",
+      "occurrence": 1,
+      "task_id": "PM-025",
+      "window_end": "2026-12-17",
+      "window_start": "2026-12-13"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "ELEC",
+      "est_hours": 4.0,
+      "nominal_due": "2026-12-15",
+      "occurrence": 1,
+      "task_id": "PM-037",
+      "window_end": "2026-12-20",
+      "window_start": "2026-12-10"
+    },
+    {
+      "asset_id": "DEMO-CHILL-06",
+      "craft": "ELEC",
+      "est_hours": 20.0,
+      "nominal_due": "2026-12-16",
+      "occurrence": 1,
+      "task_id": "PM-001",
+      "window_end": "2026-12-17",
+      "window_start": "2026-12-15"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "ELEC",
+      "est_hours": 20.0,
+      "nominal_due": "2026-12-16",
+      "occurrence": 1,
+      "task_id": "PM-022",
+      "window_end": "2026-12-17",
+      "window_start": "2026-12-15"
+    },
+    {
+      "asset_id": "DEMO-CONV-12",
+      "craft": "ELEC",
+      "est_hours": 20.0,
+      "nominal_due": "2026-12-16",
+      "occurrence": 1,
+      "task_id": "PM-031",
+      "window_end": "2026-12-17",
+      "window_start": "2026-12-15"
+    },
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "LUBE",
+      "est_hours": 12.0,
+      "nominal_due": "2026-12-17",
+      "occurrence": 1,
+      "task_id": "PM-003",
+      "window_end": "2026-12-31",
+      "window_start": "2026-12-03"
+    },
+    {
+      "asset_id": "DEMO-CONV-12",
+      "craft": "LUBE",
+      "est_hours": 12.0,
+      "nominal_due": "2026-12-17",
+      "occurrence": 1,
+      "task_id": "PM-019",
+      "window_end": "2026-12-31",
+      "window_start": "2026-12-03"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "ELEC",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-17",
+      "occurrence": 3,
+      "task_id": "PM-039",
+      "window_end": "2026-12-18",
+      "window_start": "2026-12-16"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-17",
+      "occurrence": 2,
+      "task_id": "PM-040",
+      "window_end": "2026-12-18",
+      "window_start": "2026-12-16"
+    },
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-18",
+      "occurrence": 2,
+      "task_id": "PM-013",
+      "window_end": "2026-12-19",
+      "window_start": "2026-12-17"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "LUBE",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-18",
+      "occurrence": 2,
+      "task_id": "PM-017",
+      "window_end": "2026-12-19",
+      "window_start": "2026-12-17"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-18",
+      "occurrence": 2,
+      "task_id": "PM-027",
+      "window_end": "2026-12-20",
+      "window_start": "2026-12-16"
+    },
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "LUBE",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-19",
+      "occurrence": 1,
+      "task_id": "PM-007",
+      "window_end": "2026-12-23",
+      "window_start": "2026-12-15"
+    },
+    {
+      "asset_id": "DEMO-PACK-10",
+      "craft": "LUBE",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-19",
+      "occurrence": 2,
+      "task_id": "PM-021",
+      "window_end": "2026-12-22",
+      "window_start": "2026-12-16"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "MECH",
+      "est_hours": 9.0,
+      "nominal_due": "2026-12-20",
+      "occurrence": 1,
+      "task_id": "PM-005",
+      "window_end": "2026-12-26",
+      "window_start": "2026-12-14"
+    },
+    {
+      "asset_id": "DEMO-FAN-03",
+      "craft": "MECH",
+      "est_hours": 9.0,
+      "nominal_due": "2026-12-20",
+      "occurrence": 1,
+      "task_id": "PM-010",
+      "window_end": "2026-12-26",
+      "window_start": "2026-12-14"
+    },
+    {
+      "asset_id": "DEMO-PUMP-01",
+      "craft": "MECH",
+      "est_hours": 9.0,
+      "nominal_due": "2026-12-20",
+      "occurrence": 1,
+      "task_id": "PM-012",
+      "window_end": "2026-12-26",
+      "window_start": "2026-12-14"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "ELEC",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-20",
+      "occurrence": 2,
+      "task_id": "PM-015",
+      "window_end": "2026-12-22",
+      "window_start": "2026-12-18"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-20",
+      "occurrence": 3,
+      "task_id": "PM-018",
+      "window_end": "2026-12-21",
+      "window_start": "2026-12-19"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-20",
+      "occurrence": 1,
+      "task_id": "PM-028",
+      "window_end": "2026-12-21",
+      "window_start": "2026-12-19"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-20",
+      "occurrence": 3,
+      "task_id": "PM-032",
+      "window_end": "2026-12-21",
+      "window_start": "2026-12-19"
+    },
+    {
+      "asset_id": "DEMO-OVEN-08",
+      "craft": "MECH",
+      "est_hours": 9.0,
+      "nominal_due": "2026-12-20",
+      "occurrence": 1,
+      "task_id": "PM-036",
+      "window_end": "2026-12-26",
+      "window_start": "2026-12-14"
+    },
+    {
+      "asset_id": "DEMO-COMP-02",
+      "craft": "ELEC",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-21",
+      "occurrence": 3,
+      "task_id": "PM-011",
+      "window_end": "2026-12-22",
+      "window_start": "2026-12-20"
+    },
+    {
+      "asset_id": "DEMO-OVEN-08",
+      "craft": "LUBE",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-21",
+      "occurrence": 3,
+      "task_id": "PM-029",
+      "window_end": "2026-12-22",
+      "window_start": "2026-12-20"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "MECH",
+      "est_hours": 4.0,
+      "nominal_due": "2026-12-21",
+      "occurrence": 1,
+      "task_id": "PM-030",
+      "window_end": "2026-12-25",
+      "window_start": "2026-12-17"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "ELEC",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-22",
+      "occurrence": 3,
+      "task_id": "PM-002",
+      "window_end": "2026-12-23",
+      "window_start": "2026-12-21"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "LUBE",
+      "est_hours": 3.0,
+      "nominal_due": "2026-12-26",
+      "occurrence": 2,
+      "task_id": "PM-024",
+      "window_end": "2026-12-28",
+      "window_start": "2026-12-24"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-27",
+      "occurrence": 4,
+      "task_id": "PM-018",
+      "window_end": "2026-12-28",
+      "window_start": "2026-12-26"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "MECH",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-27",
+      "occurrence": 4,
+      "task_id": "PM-032",
+      "window_end": "2026-12-28",
+      "window_start": "2026-12-26"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "LUBE",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-27",
+      "occurrence": 2,
+      "task_id": "PM-034",
+      "window_end": "2026-12-28",
+      "window_start": "2026-12-26"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "MECH",
+      "est_hours": 3.0,
+      "nominal_due": "2026-12-27",
+      "occurrence": 2,
+      "task_id": "PM-035",
+      "window_end": "2026-12-28",
+      "window_start": "2026-12-26"
+    },
+    {
+      "asset_id": "DEMO-CHILL-06",
+      "craft": "ELEC",
+      "est_hours": 2.0,
+      "nominal_due": "2026-12-27",
+      "occurrence": 1,
+      "task_id": "PM-038",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-22"
+    },
+    {
+      "asset_id": "DEMO-COMP-02",
+      "craft": "ELEC",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-28",
+      "occurrence": 4,
+      "task_id": "PM-011",
+      "window_end": "2026-12-29",
+      "window_start": "2026-12-27"
+    },
+    {
+      "asset_id": "DEMO-OVEN-08",
+      "craft": "LUBE",
+      "est_hours": 1.5,
+      "nominal_due": "2026-12-28",
+      "occurrence": 4,
+      "task_id": "PM-029",
+      "window_end": "2026-12-29",
+      "window_start": "2026-12-27"
+    },
+    {
+      "asset_id": "DEMO-MIXER-05",
+      "craft": "ELEC",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-29",
+      "occurrence": 4,
+      "task_id": "PM-002",
+      "window_end": "2026-12-30",
+      "window_start": "2026-12-28"
+    },
+    {
+      "asset_id": "DEMO-FAN-03",
+      "craft": "MECH",
+      "est_hours": 4.0,
+      "nominal_due": "2026-12-29",
+      "occurrence": 2,
+      "task_id": "PM-025",
+      "window_end": "2026-12-31",
+      "window_start": "2026-12-27"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "LUBE",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-30",
+      "occurrence": 3,
+      "task_id": "PM-040",
+      "window_end": "2026-12-31",
+      "window_start": "2026-12-29"
+    },
+    {
+      "asset_id": "DEMO-MOTOR-04",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-31",
+      "occurrence": 3,
+      "task_id": "PM-027",
+      "window_end": "2027-01-02",
+      "window_start": "2026-12-29"
+    },
+    {
+      "asset_id": "DEMO-LIFT-09",
+      "craft": "ELEC",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-31",
+      "occurrence": 4,
+      "task_id": "PM-039",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-30"
+    }
+  ]
+}

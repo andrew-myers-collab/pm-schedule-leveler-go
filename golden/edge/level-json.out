@@ -1,0 +1,769 @@
+{
+  "findings": [
+    {
+      "code": "PM005",
+      "message": "DEMO-A2: reading 10 on 2026-12-23 is lower than 520 on 2026-12-22",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "E-01: overdue, nominal due 2026-10-08, 81 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "ELEC week 2027-W01: load 0.50 h is over capacity 0.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "ELEC week 2027-W03: load 1.00 h is over capacity 0.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "ELEC week 2027-W04: load 5.25 h is over capacity 0.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "ELEC week 2027-W05: load 3.50 h is over capacity 0.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "MECH week 2026-W53: load 68.00 h is over capacity 40.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "MECH week 2027-W03: load 56.00 h is over capacity 40.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "MECH week 2027-W04: load 1.00 h is over capacity 0.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM020",
+      "message": "MECH week 2027-W05: load 1.00 h is over capacity 0.00 h",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 10: window 2026-12-09..2026-12-11 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 11: window 2026-12-16..2026-12-18 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 12: window 2026-12-23..2026-12-25 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 2: window 2026-10-14..2026-10-16 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 3: window 2026-10-21..2026-10-23 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 4: window 2026-10-28..2026-10-30 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 5: window 2026-11-04..2026-11-06 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 6: window 2026-11-11..2026-11-13 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 7: window 2026-11-18..2026-11-20 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 8: window 2026-11-25..2026-11-27 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM021",
+      "message": "E-01 occurrence 9: window 2026-12-02..2026-12-04 is outside the horizon, placed in 2026-W53",
+      "severity": "warning"
+    },
+    {
+      "code": "PM030",
+      "message": "E-04: no run rate for DEMO-A3, meter basis skipped; task left out",
+      "severity": "warning"
+    },
+    {
+      "code": "PM030",
+      "message": "E-05: no run rate for DEMO-A3, meter basis skipped",
+      "severity": "warning"
+    }
+  ],
+  "load": [
+    {
+      "after": 3.5,
+      "before": 3.0,
+      "capacity": 10.0,
+      "craft": "ELEC",
+      "week": "2026-W53"
+    },
+    {
+      "after": 0.5,
+      "before": 1.0,
+      "capacity": 0.0,
+      "craft": "ELEC",
+      "week": "2027-W01"
+    },
+    {
+      "after": 7.75,
+      "before": 7.75,
+      "capacity": 15.0,
+      "craft": "ELEC",
+      "week": "2027-W02"
+    },
+    {
+      "after": 1.0,
+      "before": 1.0,
+      "capacity": 0.0,
+      "craft": "ELEC",
+      "week": "2027-W03"
+    },
+    {
+      "after": 5.25,
+      "before": 7.25,
+      "capacity": 0.0,
+      "craft": "ELEC",
+      "week": "2027-W04"
+    },
+    {
+      "after": 3.5,
+      "before": 1.5,
+      "capacity": 0.0,
+      "craft": "ELEC",
+      "week": "2027-W05"
+    },
+    {
+      "after": 68.0,
+      "before": 68.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2026-W53"
+    },
+    {
+      "after": 1.0,
+      "before": 1.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W01"
+    },
+    {
+      "after": 4.0,
+      "before": 1.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W02"
+    },
+    {
+      "after": 56.0,
+      "before": 59.0,
+      "capacity": 40.0,
+      "craft": "MECH",
+      "week": "2027-W03"
+    },
+    {
+      "after": 1.0,
+      "before": 1.0,
+      "capacity": 0.0,
+      "craft": "MECH",
+      "week": "2027-W04"
+    },
+    {
+      "after": 1.0,
+      "before": 1.0,
+      "capacity": 0.0,
+      "craft": "MECH",
+      "week": "2027-W05"
+    }
+  ],
+  "peaks": {
+    "ELEC": {
+      "peak_after": 7.75,
+      "peak_before": 7.75,
+      "ratio_after": 2.16,
+      "ratio_before": 2.16
+    },
+    "MECH": {
+      "peak_after": 68.0,
+      "peak_before": 68.0,
+      "ratio_after": 3.11,
+      "ratio_before": 3.11
+    }
+  },
+  "schedule": [
+    {
+      "craft": "ELEC",
+      "est_hours": 2.0,
+      "flag": "",
+      "nominal_due": "2027-01-03",
+      "occurrence": 1,
+      "shift_days": -1,
+      "task_id": "E-05",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-04",
+      "window_start": "2027-01-02"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "",
+      "nominal_due": "2026-12-30",
+      "occurrence": 1,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-28"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "",
+      "nominal_due": "2027-01-02",
+      "occurrence": 2,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-04",
+      "window_start": "2026-12-31"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "",
+      "nominal_due": "2027-01-05",
+      "occurrence": 3,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W01",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-07",
+      "window_start": "2027-01-03"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "",
+      "nominal_due": "2026-10-08",
+      "occurrence": 1,
+      "shift_days": 81,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-12-28",
+      "window_start": "2026-12-28"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-10-15",
+      "occurrence": 2,
+      "shift_days": 74,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-10-16",
+      "window_start": "2026-10-14"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-10-22",
+      "occurrence": 3,
+      "shift_days": 67,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-10-23",
+      "window_start": "2026-10-21"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-10-29",
+      "occurrence": 4,
+      "shift_days": 60,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-10-30",
+      "window_start": "2026-10-28"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-11-05",
+      "occurrence": 5,
+      "shift_days": 53,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-11-06",
+      "window_start": "2026-11-04"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-11-12",
+      "occurrence": 6,
+      "shift_days": 46,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-11-13",
+      "window_start": "2026-11-11"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-11-19",
+      "occurrence": 7,
+      "shift_days": 39,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-11-20",
+      "window_start": "2026-11-18"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-11-26",
+      "occurrence": 8,
+      "shift_days": 32,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-11-27",
+      "window_start": "2026-11-25"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-12-03",
+      "occurrence": 9,
+      "shift_days": 25,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-12-04",
+      "window_start": "2026-12-02"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-12-10",
+      "occurrence": 10,
+      "shift_days": 18,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-12-11",
+      "window_start": "2026-12-09"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-12-17",
+      "occurrence": 11,
+      "shift_days": 11,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-12-18",
+      "window_start": "2026-12-16"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM021",
+      "nominal_due": "2026-12-24",
+      "occurrence": 12,
+      "shift_days": 4,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2026-12-25",
+      "window_start": "2026-12-23"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM020",
+      "nominal_due": "2026-12-31",
+      "occurrence": 13,
+      "shift_days": -1,
+      "task_id": "E-01",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-30"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 30.0,
+      "flag": "PM020",
+      "nominal_due": "2026-12-31",
+      "occurrence": 1,
+      "shift_days": -1,
+      "task_id": "E-06",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-30"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 25.0,
+      "flag": "PM020",
+      "nominal_due": "2026-12-31",
+      "occurrence": 1,
+      "shift_days": -1,
+      "task_id": "E-07",
+      "week_nominal": "2026-W53",
+      "week_scheduled": "2026-W53",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-30"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-01-08",
+      "occurrence": 4,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W01",
+      "week_scheduled": "2027-W01",
+      "window_end": "2027-01-10",
+      "window_start": "2027-01-06"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "",
+      "nominal_due": "2027-01-07",
+      "occurrence": 14,
+      "shift_days": -1,
+      "task_id": "E-01",
+      "week_nominal": "2027-W01",
+      "week_scheduled": "2027-W01",
+      "window_end": "2027-01-08",
+      "window_start": "2027-01-06"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 4.25,
+      "flag": "",
+      "nominal_due": "2027-01-11",
+      "occurrence": 1,
+      "shift_days": 0,
+      "task_id": "E-03",
+      "week_nominal": "2027-W02",
+      "week_scheduled": "2027-W02",
+      "window_end": "2027-01-14",
+      "window_start": "2027-01-08"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 2.0,
+      "flag": "",
+      "nominal_due": "2027-01-17",
+      "occurrence": 2,
+      "shift_days": -1,
+      "task_id": "E-05",
+      "week_nominal": "2027-W02",
+      "week_scheduled": "2027-W02",
+      "window_end": "2027-01-18",
+      "window_start": "2027-01-16"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "",
+      "nominal_due": "2027-01-11",
+      "occurrence": 5,
+      "shift_days": 0,
+      "task_id": "E-08",
+      "week_nominal": "2027-W02",
+      "week_scheduled": "2027-W02",
+      "window_end": "2027-01-13",
+      "window_start": "2027-01-09"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "",
+      "nominal_due": "2027-01-14",
+      "occurrence": 6,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W02",
+      "week_scheduled": "2027-W02",
+      "window_end": "2027-01-16",
+      "window_start": "2027-01-12"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "",
+      "nominal_due": "2027-01-17",
+      "occurrence": 7,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W02",
+      "week_scheduled": "2027-W02",
+      "window_end": "2027-01-19",
+      "window_start": "2027-01-15"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "",
+      "nominal_due": "2027-01-14",
+      "occurrence": 15,
+      "shift_days": -1,
+      "task_id": "E-01",
+      "week_nominal": "2027-W02",
+      "week_scheduled": "2027-W02",
+      "window_end": "2027-01-15",
+      "window_start": "2027-01-13"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 3.0,
+      "flag": "",
+      "nominal_due": "2027-01-20",
+      "occurrence": 1,
+      "shift_days": -5,
+      "task_id": "E-02",
+      "week_nominal": "2027-W03",
+      "week_scheduled": "2027-W02",
+      "window_end": "2027-01-25",
+      "window_start": "2027-01-15"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-01-20",
+      "occurrence": 8,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W03",
+      "week_scheduled": "2027-W03",
+      "window_end": "2027-01-22",
+      "window_start": "2027-01-18"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-01-26",
+      "occurrence": 10,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W04",
+      "week_scheduled": "2027-W03",
+      "window_end": "2027-01-28",
+      "window_start": "2027-01-24"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM020",
+      "nominal_due": "2027-01-21",
+      "occurrence": 16,
+      "shift_days": -1,
+      "task_id": "E-01",
+      "week_nominal": "2027-W03",
+      "week_scheduled": "2027-W03",
+      "window_end": "2027-01-22",
+      "window_start": "2027-01-20"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 30.0,
+      "flag": "",
+      "nominal_due": "2027-01-21",
+      "occurrence": 2,
+      "shift_days": -1,
+      "task_id": "E-06",
+      "week_nominal": "2027-W03",
+      "week_scheduled": "2027-W03",
+      "window_end": "2027-01-22",
+      "window_start": "2027-01-20"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 25.0,
+      "flag": "PM020",
+      "nominal_due": "2027-01-21",
+      "occurrence": 2,
+      "shift_days": -1,
+      "task_id": "E-07",
+      "week_nominal": "2027-W03",
+      "week_scheduled": "2027-W03",
+      "window_end": "2027-01-22",
+      "window_start": "2027-01-20"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 4.25,
+      "flag": "PM020",
+      "nominal_due": "2027-01-31",
+      "occurrence": 2,
+      "shift_days": -3,
+      "task_id": "E-03",
+      "week_nominal": "2027-W04",
+      "week_scheduled": "2027-W04",
+      "window_end": "2027-02-03",
+      "window_start": "2027-01-28"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-01-23",
+      "occurrence": 9,
+      "shift_days": 2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W03",
+      "week_scheduled": "2027-W04",
+      "window_end": "2027-01-25",
+      "window_start": "2027-01-21"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-01-29",
+      "occurrence": 11,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W04",
+      "week_scheduled": "2027-W04",
+      "window_end": "2027-01-31",
+      "window_start": "2027-01-27"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM020",
+      "nominal_due": "2027-01-28",
+      "occurrence": 17,
+      "shift_days": -1,
+      "task_id": "E-01",
+      "week_nominal": "2027-W04",
+      "week_scheduled": "2027-W04",
+      "window_end": "2027-01-29",
+      "window_start": "2027-01-27"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 2.0,
+      "flag": "PM020",
+      "nominal_due": "2027-01-31",
+      "occurrence": 3,
+      "shift_days": 1,
+      "task_id": "E-05",
+      "week_nominal": "2027-W04",
+      "week_scheduled": "2027-W05",
+      "window_end": "2027-02-01",
+      "window_start": "2027-01-30"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-02-01",
+      "occurrence": 12,
+      "shift_days": 0,
+      "task_id": "E-08",
+      "week_nominal": "2027-W05",
+      "week_scheduled": "2027-W05",
+      "window_end": "2027-02-03",
+      "window_start": "2027-01-30"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-02-04",
+      "occurrence": 13,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W05",
+      "week_scheduled": "2027-W05",
+      "window_end": "2027-02-06",
+      "window_start": "2027-02-02"
+    },
+    {
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "flag": "PM020",
+      "nominal_due": "2027-02-07",
+      "occurrence": 14,
+      "shift_days": -2,
+      "task_id": "E-08",
+      "week_nominal": "2027-W05",
+      "week_scheduled": "2027-W05",
+      "window_end": "2027-02-09",
+      "window_start": "2027-02-05"
+    },
+    {
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "flag": "PM020",
+      "nominal_due": "2027-02-04",
+      "occurrence": 18,
+      "shift_days": -1,
+      "task_id": "E-01",
+      "week_nominal": "2027-W05",
+      "week_scheduled": "2027-W05",
+      "window_end": "2027-02-05",
+      "window_start": "2027-02-03"
+    }
+  ],
+  "today": "2026-12-28",
+  "weeks": 6
+}

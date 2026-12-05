@@ -1,0 +1,6 @@
+PM005 warning: DEMO-COMP-02: reading 24.8 on 2026-09-23 is lower than 2443.7 on 2026-09-22
+PM010 warning: PM-021: overdue, nominal due 2026-11-19, 12 days late
+PM010 warning: PM-026: overdue, nominal due 2026-11-11, 20 days late
+PM010 warning: PM-039: overdue, nominal due 2026-11-19, 12 days late
+PM020 warning: ELEC week 2026-W51: load 64.50 h is over capacity 40.00 h
+PM030 warning: PM-020: no run rate for DEMO-FILL-11, meter basis skipped; task left out

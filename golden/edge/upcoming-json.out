@@ -1,0 +1,176 @@
+{
+  "findings": [
+    {
+      "code": "PM005",
+      "message": "DEMO-A2: reading 10 on 2026-12-23 is lower than 520 on 2026-12-22",
+      "severity": "warning"
+    },
+    {
+      "code": "PM010",
+      "message": "E-01: overdue, nominal due 2026-10-08, 81 days late",
+      "severity": "warning"
+    },
+    {
+      "code": "PM030",
+      "message": "E-04: no run rate for DEMO-A3, meter basis skipped; task left out",
+      "severity": "warning"
+    },
+    {
+      "code": "PM030",
+      "message": "E-05: no run rate for DEMO-A3, meter basis skipped",
+      "severity": "warning"
+    }
+  ],
+  "occurrences": [
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2026-12-30",
+      "occurrence": 1,
+      "task_id": "E-08",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-28"
+    },
+    {
+      "asset_id": "DEMO-A1",
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "nominal_due": "2026-12-31",
+      "occurrence": 13,
+      "task_id": "E-01",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-30"
+    },
+    {
+      "asset_id": "DEMO-A1",
+      "craft": "MECH",
+      "est_hours": 30.0,
+      "nominal_due": "2026-12-31",
+      "occurrence": 1,
+      "task_id": "E-06",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-30"
+    },
+    {
+      "asset_id": "DEMO-A1",
+      "craft": "MECH",
+      "est_hours": 25.0,
+      "nominal_due": "2026-12-31",
+      "occurrence": 1,
+      "task_id": "E-07",
+      "window_end": "2027-01-01",
+      "window_start": "2026-12-30"
+    },
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2027-01-02",
+      "occurrence": 2,
+      "task_id": "E-08",
+      "window_end": "2027-01-04",
+      "window_start": "2026-12-31"
+    },
+    {
+      "asset_id": "DEMO-A3",
+      "craft": "ELEC",
+      "est_hours": 2.0,
+      "nominal_due": "2027-01-03",
+      "occurrence": 1,
+      "task_id": "E-05",
+      "window_end": "2027-01-04",
+      "window_start": "2027-01-02"
+    },
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2027-01-05",
+      "occurrence": 3,
+      "task_id": "E-08",
+      "window_end": "2027-01-07",
+      "window_start": "2027-01-03"
+    },
+    {
+      "asset_id": "DEMO-A1",
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "nominal_due": "2027-01-07",
+      "occurrence": 14,
+      "task_id": "E-01",
+      "window_end": "2027-01-08",
+      "window_start": "2027-01-06"
+    },
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2027-01-08",
+      "occurrence": 4,
+      "task_id": "E-08",
+      "window_end": "2027-01-10",
+      "window_start": "2027-01-06"
+    },
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 4.25,
+      "nominal_due": "2027-01-11",
+      "occurrence": 1,
+      "task_id": "E-03",
+      "window_end": "2027-01-14",
+      "window_start": "2027-01-08"
+    },
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2027-01-11",
+      "occurrence": 5,
+      "task_id": "E-08",
+      "window_end": "2027-01-13",
+      "window_start": "2027-01-09"
+    },
+    {
+      "asset_id": "DEMO-A1",
+      "craft": "MECH",
+      "est_hours": 1.0,
+      "nominal_due": "2027-01-14",
+      "occurrence": 15,
+      "task_id": "E-01",
+      "window_end": "2027-01-15",
+      "window_start": "2027-01-13"
+    },
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2027-01-14",
+      "occurrence": 6,
+      "task_id": "E-08",
+      "window_end": "2027-01-16",
+      "window_start": "2027-01-12"
+    },
+    {
+      "asset_id": "DEMO-A3",
+      "craft": "ELEC",
+      "est_hours": 2.0,
+      "nominal_due": "2027-01-17",
+      "occurrence": 2,
+      "task_id": "E-05",
+      "window_end": "2027-01-18",
+      "window_start": "2027-01-16"
+    },
+    {
+      "asset_id": "DEMO-A2",
+      "craft": "ELEC",
+      "est_hours": 0.5,
+      "nominal_due": "2027-01-17",
+      "occurrence": 7,
+      "task_id": "E-08",
+      "window_end": "2027-01-19",
+      "window_start": "2027-01-15"
+    }
+  ]
+}
