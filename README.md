@@ -1,5 +1,7 @@
 # pm-schedule-leveler-go
 
+[![ci](https://github.com/andrew-myers-collab/pm-schedule-leveler-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/pm-schedule-leveler-go/actions/workflows/ci.yml)
+
 Preventive maintenance (PM) tasks fall due by calendar or by run hours, so the weekly work load jumps up and down. Some weeks need more craft hours than exist, and other weeks are empty. This tool calculates the next due date and tolerance window of each PM task from calendar intervals and run-hour meter readings. It moves each occurrence to the least-loaded week inside its window, and prints the leveled schedule plus overdue and upcoming reports.
 
 This is a Go port of the Python tool `pm-schedule-leveler`. It has the same rules, rule IDs, rounding, output fields and exit codes, and gives the same output on the same synthetic data. Go standard library only.
